@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p align="left"> 
-  Olá! Meu nome é Nicolas Haubricht, sou estudante de Engenharia de Software na FIAP, atualmente no quinto semestre. Me dedico ao aprendizado em desenvolvimento de software, IoT e análise de dados.
+  Olá! Meu nome é Nicolas Haubricht, sou estudante de Engenharia de Software na FIAP, atualmente no sétimo semestre. Me dedico ao aprendizado em desenvolvimento de software, IoT e análise de dados.
 </p>
 
 <p align="left"> 
